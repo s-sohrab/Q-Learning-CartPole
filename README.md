@@ -28,26 +28,26 @@ After training for **5,000 episodes**, the agent was evaluated on **100 independ
 
 ## 📁 Project Structure
 
-
+```
 Q-Learning-CartPole/
 │
 ├── main.py              # Complete implementation (Agent class, Training, Evaluation, Plotting)
 ├── requirements.txt     # Python dependencies
 └── README.md            # Project documentation (this file)
+```
 
-
-##🚀 Quick Start
-Prerequisites
+## 🚀 Quick Start
+P**rerequisites**
 Ensure you have Python 3.8+ installed.
 
 ## Installation
-Clone the repository:
+1-**Clone the repository:**
 
 bash
 git clone https://github.com/s-sohrab/Q-Learning-CartPole.git
 cd Q-Learning-CartPole
 
-# Install the required dependencies:
+2-** Install the required dependencies:**
 
 bash
 pip install -r requirements.txt
