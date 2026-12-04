@@ -1,36 +1,21 @@
-
 # 🎯 Q-Learning CartPole: A Tabular Reinforcement Learning Agent
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)
-![Gymnasium](https://img.shields.io/badge/Gymnasium-0.29.1-green?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-1.26.4-blue?style=for-the-badge&logo=numpy)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
-
-**A complete implementation of Tabular Q-Learning for the classic CartPole-v1 environment, featuring state discretization, ε-greedy exploration, and comprehensive performance analysis.**
-
-</div>
-
----
-
 ## 📖 Overview
-This repository contains a clean, modular, and fully documented implementation of a **Tabular Q-Learning** agent designed to solve the `CartPole-v1` environment from the [Gymnasium](https://gymnasium.farama.org/) library. 
+
+This repository contains a clean, modular, and fully documented implementation of a **Tabular Q-Learning** agent designed to solve the `CartPole-v1` environment from the [Gymnasium](https://gymnasium.farama.org/) library.
 
 Unlike supervised learning, the agent learns optimal behavior through trial-and-error interactions with the environment, using the **Bellman Equation** to iteratively update a Q-Table. To handle the continuous state space of CartPole, we employ a **state discretization** technique, mapping continuous observations into a finite grid of bins.
 
----
-
 ## ✨ Key Features
+
 - **Object-Oriented Design:** Modular code structure with a dedicated `QLearningAgent` class.
 - **State Discretization:** Robust mapping of continuous 4D state space into a discrete grid `(12, 24, 12, 24)`.
 - **ε-Greedy Exploration:** Dynamic decay of exploration rate (`epsilon`) to balance exploration vs. exploitation.
 - **Correct Terminal State Handling:** Implements `best_next_q = 0` for terminal states to prevent the agent from learning incorrect behaviors at the end of an episode.
 - **Comprehensive Evaluation:** Includes a separate evaluation loop (without exploration) and visualizes the learning curve using `matplotlib`.
 
----
-
 ## 📊 Results & Performance
+
 After training for **5,000 episodes**, the agent was evaluated on **100 independent test episodes** (with `epsilon = 0`):
 
 | Metric | Value |
@@ -41,10 +26,9 @@ After training for **5,000 episodes**, the agent was evaluated on **100 independ
 
 > **Note:** The agent consistently achieves the maximum possible reward (500 steps) in a significant number of test episodes, demonstrating successful convergence and stable policy learning.
 
----
-
 ## 📁 Project Structure
-```text
+
+
 Q-Learning-CartPole/
 │
 ├── main.py              # Complete implementation (Agent class, Training, Evaluation, Plotting)
@@ -83,116 +67,15 @@ pole_angular_velocity: 24 bins (bounded to [-1.0, 1.0])
 
 2. Q-Learning Update Rule
 The Q-Table is updated using the standard Bellman equation:
+<img width="457" height="65" alt="image" src="https://github.com/user-attachments/assets/b7ecd4b1-a789-45b6-bdc4-cda200c672a6" />
 
-Q
-(
-s
-,
-a
-)
-←
-Q
-(
-s
-,
-a
-)
-+
-α
-[
-r
-+
-γ
-max
-⁡
-a
-′
-Q
-(
-s
-′
-,
-a
-′
-)
-−
-Q
-(
-s
-,
-a
-)
-]
-Q(s,a)←Q(s,a)+α[r+γ 
-a 
-′
- 
-max
-​
- Q(s 
-′
- ,a 
-′
- )−Q(s,a)]
-Learning Rate (
-α
-α): 0.1
 
-Discount Factor (
-γ
-γ): 0.99
-
-Terminal State Handling: If 
-s
-′
-s 
-′
-  is a terminal state, 
-max
-⁡
-a
-′
-Q
-(
-s
-′
-,
-a
-′
-)
-max 
-a 
-′
- 
-​
- Q(s 
-′
- ,a 
-′
- ) is set to 0.
-
-3. Exploration Strategy
-We use an ε-greedy policy:
-
-Start with 
-ϵ
-=
-1.0
-ϵ=1.0 (pure exploration).
-
-Decay 
-ϵ
-ϵ by a factor of 0.9995 after each episode.
-
-Minimum 
-ϵ
-=
-0.01
-ϵ=0.01 to maintain a small amount of exploration.
 
 📈 Learning Curve
-(Insert your generated plot here in GitHub by uploading the image and replacing this text with ![Learning Curve](path_to_image.png))
+(Upload your generated plot to the repository and replace the line below with the actual image path)
 
+markdown
+![Learning Curve](path_to_image.png)
 The plot above illustrates the reward per episode (light blue) and the 100-episode moving average (red line). The upward trend confirms that the agent successfully learns to balance the pole over time.
 
 🔮 Future Work
