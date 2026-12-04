@@ -42,7 +42,7 @@ Installation
 Clone the repository:
 
 bash
-git clone https://github.com/YOUR_USERNAME/Q-Learning-CartPole.git
+git clone https://github.com/s-sohrab/Q-Learning-CartPole.git
 cd Q-Learning-CartPole
 Install the required dependencies:
 
