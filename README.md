@@ -77,15 +77,6 @@ The Q-Table is updated using the standard Bellman equation:
 <img width="457" height="65" alt="image" src="https://github.com/user-attachments/assets/b7ecd4b1-a789-45b6-bdc4-cda200c672a6" />
 
 
-
-## 📈 Learning Curve
-(Upload your generated plot to the repository and replace the line below with the actual image path)
-
-markdown
-![Learning Curve](path_to_image.png)
-
- The plot above illustrates the reward per episode (light blue) and the 100-episode moving average (red line). The upward trend confirms that the agent successfully learns to balance the pole over time.
-
 ## 🔮 Future Work
 -**Deep Q-Network (DQN):** Replace the tabular Q-Table with a neural network to handle continuous states without discretization.
 
