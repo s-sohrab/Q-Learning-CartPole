@@ -34,6 +34,8 @@ Q-Learning-CartPole/
 ├── main.py              # Complete implementation (Agent class, Training, Evaluation, Plotting)
 ├── requirements.txt     # Python dependencies
 └── README.md            # Project documentation (this file)
+
+
 🚀 Quick Start
 Prerequisites
 Ensure you have Python 3.8+ installed.
@@ -45,14 +47,19 @@ bash
 git clone https://github.com/s-sohrab/Q-Learning-CartPole.git
 cd Q-Learning-CartPole
 Install the required dependencies:
+Install the required dependencies:
 
 bash
 pip install -r requirements.txt
+
+
 Usage
 Run the main script to train the agent, evaluate its performance, and generate the learning curve plot:
 
 bash
 python main.py
+
+
 🧠 Methodology & Implementation Details
 1. State Discretization
 The CartPole environment provides a 4-dimensional continuous state: [cart_position, cart_velocity, pole_angle, pole_angular_velocity]. We discretize each dimension into a predefined number of bins:
