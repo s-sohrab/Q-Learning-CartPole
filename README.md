@@ -36,31 +36,31 @@ Q-Learning-CartPole/
 └── README.md            # Project documentation (this file)
 
 
-🚀 Quick Start
+##🚀 Quick Start
 Prerequisites
 Ensure you have Python 3.8+ installed.
 
-Installation
+## Installation
 Clone the repository:
 
 bash
 git clone https://github.com/s-sohrab/Q-Learning-CartPole.git
 cd Q-Learning-CartPole
-Install the required dependencies:
-Install the required dependencies:
+
+# Install the required dependencies:
 
 bash
 pip install -r requirements.txt
 
 
-Usage
+ ## Usage
 Run the main script to train the agent, evaluate its performance, and generate the learning curve plot:
 
 bash
 python main.py
 
 
-🧠 Methodology & Implementation Details
+## 🧠 Methodology & Implementation Details
 1. State Discretization
 The CartPole environment provides a 4-dimensional continuous state: [cart_position, cart_velocity, pole_angle, pole_angular_velocity]. We discretize each dimension into a predefined number of bins:
 
@@ -78,21 +78,22 @@ The Q-Table is updated using the standard Bellman equation:
 
 
 
-📈 Learning Curve
+## 📈 Learning Curve
 (Upload your generated plot to the repository and replace the line below with the actual image path)
 
 markdown
 ![Learning Curve](path_to_image.png)
-The plot above illustrates the reward per episode (light blue) and the 100-episode moving average (red line). The upward trend confirms that the agent successfully learns to balance the pole over time.
 
-🔮 Future Work
-Deep Q-Network (DQN): Replace the tabular Q-Table with a neural network to handle continuous states without discretization.
+ The plot above illustrates the reward per episode (light blue) and the 100-episode moving average (red line). The upward trend confirms that the agent successfully learns to balance the pole over time.
 
-Hyperparameter Tuning: Use Grid Search or Optuna to find the optimal number of bins and learning rates.
+## 🔮 Future Work
+-**Deep Q-Network (DQN):** Replace the tabular Q-Table with a neural network to handle continuous states without discretization.
 
-Environment Variations: Test the agent's generalization capability by applying noise to the environment dynamics.
+-**Hyperparameter Tuning:** Use Grid Search or Optuna to find the optimal number of bins and learning rates.
 
-📜 License
+-**Environment Variations:** Test the agent's generalization capability by applying noise to the environment dynamics.
+
+## 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 <div align="center"> <i>Developed with ❤️ as part of a Reinforcement Learning Course Assignment.</i> </div> ```
