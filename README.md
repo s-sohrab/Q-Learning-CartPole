@@ -47,7 +47,7 @@ bash
 git clone https://github.com/s-sohrab/Q-Learning-CartPole.git
 cd Q-Learning-CartPole
 
-2-** Install the required dependencies:**
+2-**Install the required dependencies:**
 
 bash
 pip install -r requirements.txt
